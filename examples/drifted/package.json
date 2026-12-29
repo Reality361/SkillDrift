@@ -1,0 +1,7 @@
+{
+  "name": "skilldrift-example",
+  "private": true,
+  "packageManager": "pnpm@10.0.0",
+  "scripts": {"test": "node --test"},
+  "dependencies": {"undici": "^7.0.0"}
+}
